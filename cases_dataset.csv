@@ -1,0 +1,62 @@
+category,stress_level,context,solution,success_rate
+kuliah,8.0,Skripsi mandek & takut konsultasi,Bagi target harian kecil & wajib lapor progress,85.0
+hubungan,7.0,Gagal move on setelah 1 tahun,Alihkan ke aktivitas positif + batasi kontak,70.0
+keluarga,9.0,Tekanan keluarga soal masa depan,Konseling & komunikasi terbuka tiap minggu,90.0
+keuangan,6.0,Uang habis sebelum akhir bulan,Catat pengeluaran harian + batas harian,80.0
+kuliah,5.0,Susah fokus di kelas,Buat catatan poin & duduk depan,75.0
+hubungan,9.0,Hubungan toxic,Putus & bangun support system baru,95.0
+mental,8.0,Overthinking berat,Latihan breathing 15 menit/hari,60.0
+keuangan,7.0,Banyak hutang,Metode snowball lunasi hutang kecil dulu,85.0
+mental,6.0,Kurang percaya diri,Afirmasi + tugas kecil harian,70.0
+keluarga,5.0,Sering bertengkar,Mediasi pihak ketiga netral,65.0
+keuangan,5.0,"saya kelilit hutang sebanyak satu juta, namun saya gabisa membayarnya karena saya masih seorang mahasiswa dan uang saku saya sehari 10k, gimana  caranya saya bisa membayar hutang tersebut paling lama sebulan","Metode snowball lunasi hutang kecil dulu, coba cari pekerjaan kecil seperti part time di toko atau cafe",85.0
+kuliah,7.0,Tugas menumpuk dan deadline berdekatan,Prioritaskan tugas penting dan kerjakan satu per satu,80.0
+kuliah,6.0,Nilai ujian turun drastis,Evaluasi metode belajar dan ikut kelompok belajar,75.0
+kuliah,8.0,Takut presentasi di depan kelas,Latihan presentasi kecil di depan teman dekat,70.0
+kuliah,5.0,Bosan dengan perkuliahan online,Buat jadwal belajar fleksibel dan istirahat teratur,65.0
+kuliah,9.0,Skripsi ditolak dosen berkali-kali,Minta feedback detail dan revisi bertahap,85.0
+kuliah,6.0,Susah membagi waktu kuliah dan organisasi,Buat time blocking mingguan,70.0
+kuliah,7.0,Malas mengerjakan tugas akhir,Pecah tugas besar jadi target kecil harian,75.0
+kuliah,8.0,IPK terancam turun,Fokus perbaiki mata kuliah prioritas,80.0
+kuliah,5.0,Tidak paham materi dosen,Cari sumber tambahan seperti YouTube atau modul lain,60.0
+kuliah,7.0,Cemas menghadapi sidang skripsi,Simulasi sidang dan persiapan mental,85.0
+hubungan,6.0,Cemburu berlebihan ke pasangan,Perbaiki komunikasi dan bangun kepercayaan,70.0
+hubungan,8.0,Pasangan sering menghilang,Bicarakan ekspektasi hubungan secara jujur,75.0
+hubungan,7.0,Takut memulai hubungan baru,Kenali diri sendiri dulu sebelum membuka hati,65.0
+hubungan,9.0,Hubungan jarak jauh bikin stres,Buat jadwal komunikasi rutin,80.0
+hubungan,5.0,Susah move on dari mantan lama,Batasi stalking dan isi waktu dengan aktivitas positif,70.0
+hubungan,8.0,Sering berantem hal sepele,Latihan komunikasi asertif dan sabar,75.0
+hubungan,6.0,Merasa tidak dihargai pasangan,Sampaikan perasaan tanpa menyalahkan,70.0
+hubungan,7.0,Hubungan tanpa kejelasan tujuan,Tentukan batas dan arah hubungan,80.0
+hubungan,9.0,Diselingkuhi pasangan,Evaluasi hubungan dan utamakan kesehatan mental,90.0
+hubungan,5.0,Pasangan terlalu posesif,Buat batasan sehat dalam hubungan,65.0
+keluarga,7.0,Orang tua sering membandingkan dengan orang lain,Bicarakan perasaan secara terbuka dan tenang,70.0
+keluarga,8.0,Tekanan menikah dari keluarga,Komunikasi jujur soal kesiapan pribadi,80.0
+keluarga,6.0,Hubungan renggang dengan saudara,Luangkan waktu berkualitas bersama,65.0
+keluarga,9.0,Konflik keluarga berkepanjangan,Libatkan mediator keluarga atau konselor,85.0
+keluarga,5.0,Kurang dukungan keluarga,Dapatkan support dari lingkungan luar,60.0
+keluarga,7.0,Beban ekonomi keluarga di pundak sendiri,Diskusi pembagian tanggung jawab keluarga,75.0
+keluarga,8.0,Orang tua tidak setuju pilihan karier,Tunjukkan rencana dan komitmen nyata,80.0
+keluarga,6.0,Sering disalahkan di rumah,Tegaskan batasan dengan cara sopan,65.0
+keluarga,9.0,KDRT verbal dalam keluarga,Cari bantuan pihak profesional atau lembaga terkait,95.0
+keluarga,5.0,Komunikasi keluarga jarang,Buat waktu rutin untuk ngobrol keluarga,60.0
+keuangan,6.0,Pengeluaran tidak terkontrol,Catat keuangan harian dan evaluasi mingguan,75.0
+keuangan,8.0,Sering pinjam uang ke teman,Buat anggaran dan kurangi pengeluaran tidak penting,80.0
+keuangan,7.0,Gaji habis sebelum akhir bulan,Terapkan sistem amplop keuangan,70.0
+keuangan,9.0,Terjerat pinjol,Cari bantuan hukum dan fokus pelunasan bertahap,90.0
+keuangan,5.0,Susah menabung,Tentukan target tabungan kecil konsisten,65.0
+keuangan,8.0,Penghasilan tidak tetap,Cari sumber penghasilan tambahan,80.0
+keuangan,6.0,Boros jajan online,Hapus aplikasi belanja dan buat wishlist,70.0
+keuangan,7.0,Tagihan menumpuk,Prioritaskan tagihan utama dan negosiasi,75.0
+keuangan,9.0,Tidak bisa bayar cicilan tepat waktu,Hubungi pihak terkait untuk restrukturisasi,85.0
+keuangan,5.0,Uang saku pas-pasan,Masak sendiri dan kurangi nongkrong,60.0
+mental,7.0,Sering merasa tidak berguna,Latihan self-compassion dan jurnal syukur,70.0
+mental,8.0,Overthinking sebelum tidur,Teknik relaksasi dan batasi gadget malam hari,75.0
+mental,6.0,Sering merasa minder,Fokus pada kelebihan diri dan progres kecil,65.0
+mental,9.0,Cemas berlebihan tanpa sebab,Konsultasi profesional dan latihan grounding,90.0
+mental,5.0,Mood naik turun,Atur pola tidur dan olahraga ringan,60.0
+mental,8.0,Merasa sendirian walau ramai,Bangun koneksi yang lebih bermakna,75.0
+mental,7.0,Takut gagal terus-menerus,Ubah mindset kegagalan sebagai pembelajaran,70.0
+mental,6.0,Merasa hidup stagnan,Tentukan tujuan jangka pendek realistis,65.0
+mental,9.0,Stres berat berkepanjangan,Ambil cuti mental dan cari bantuan profesional,95.0
+mental,5.0,Sulit bersyukur,Latih gratitude journal harian,60.0
